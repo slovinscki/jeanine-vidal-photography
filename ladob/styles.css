@@ -253,7 +253,7 @@ h1, h2, h3 { font-family: "Cormorant Garamond", serif; font-weight: 300; }
     .story--two .story__image img,
     .story--three .story__image img { aspect-ratio: 3 / 2; }
     .contact-sheet { padding-inline: max(var(--page), calc((100vw - var(--max)) / 2 + var(--page))); }
-    .contact-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+    .contact-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
     .contact-grid button:nth-child(even) { margin-top: 44px; }
     .signal { padding-block: 15vh; }
     .signal__image { width: min(64vw, 1040px); }

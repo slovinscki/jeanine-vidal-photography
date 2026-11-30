@@ -38,11 +38,11 @@ const renderGallery = () => {
                         <h3 id="look-${look.number}-title">${look.title}</h3>
                         <p class="look-photo-count">${look.photos.length} fotografias</p>
                     </div>
-                    <a class="reservation-link" href="${reservationUrl}" target="_blank" rel="noopener noreferrer" aria-label="Reservar peça do Look ${look.number}: ${look.title} pelo WhatsApp">
-                        <span>Reservar peça</span><span aria-hidden="true">↗</span>
-                    </a>
                 </header>
                 <div class="photo-grid">${cards}</div>
+                <a class="reservation-link" href="${reservationUrl}" target="_blank" rel="noopener noreferrer" aria-label="Reservar peça do Look ${look.number}: ${look.title} pelo WhatsApp">
+                    <span>Reservar peça</span><span aria-hidden="true">↗</span>
+                </a>
             </section>`;
     }).join('');
     const count = document.querySelector('[data-photo-count]');

@@ -15,6 +15,11 @@ const photoPath = (filename, thumbnail = false) => {
     return `/content/brunamodas/assets/${directory}${encodeURIComponent(filename)}`;
 };
 
+const galleryImagePath = (filename) => {
+    const webp = filename.replace(/\.jpg$/i, '.webp');
+    return `/content/brunamodas/assets/${encodeURIComponent(webp)}`;
+};
+
 const renderGallery = () => {
     if (!grid) return;
     let globalIndex = 0;
@@ -24,7 +29,7 @@ const renderGallery = () => {
             const number = String(localIndex + 1).padStart(2, '0');
             return `
                 <button class="photo-card" type="button" data-photo-index="${index}" aria-label="Ampliar fotografia ${number} do Look ${look.number}: ${look.title}">
-                    <img src="${photoPath(filename, true)}" srcset="${photoPath(filename, true)} 360w, ${photoPath(filename)} 720w" sizes="(min-width: 1100px) 24vw, (min-width: 700px) 31vw, 42vw" width="360" height="540" alt="Look ${look.number}, ${look.title} — fotografia ${number} da coleção Bruna Modas" loading="lazy" fetchpriority="low" decoding="async">
+                    <img src="${photoPath(filename, true)}" srcset="${photoPath(filename, true)} 360w, ${galleryImagePath(filename)} 720w" sizes="(min-width: 1100px) 24vw, (min-width: 700px) 31vw, 42vw" width="360" height="540" alt="Look ${look.number}, ${look.title} — fotografia ${number} da coleção Bruna Modas" loading="lazy" fetchpriority="low" decoding="async">
                     <span>${number}</span>
                 </button>`;
         }).join('');

@@ -34,13 +34,8 @@ button { color: inherit; font: inherit; }
 .hero-cta { display: inline-flex; gap: 1.4rem; align-items: center; margin-top: 2rem; padding: .8rem 0; border-bottom: 1px solid rgba(255,255,255,.7); font-size: .65rem; font-weight: 500; letter-spacing: .12em; text-decoration: none; text-transform: uppercase; }
 .hero-side-note { position: absolute; right: 1.4rem; bottom: 1.4rem; margin: 0; font-size: .55rem; letter-spacing: .14em; text-transform: uppercase; writing-mode: vertical-rl; }
 
-.intro { display: grid; grid-template-columns: 1fr; gap: 2rem; padding: 5.5rem 1.4rem 6rem; }
-.section-index { margin: 0; color: var(--muted); font-size: .58rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; }
-.intro h2 { max-width: 12ch; margin: 0; font: 400 clamp(3.6rem, 13vw, 7.5rem)/.82 var(--serif); letter-spacing: -.05em; }
-.intro h2 em { color: var(--red); }
-.intro div > p:last-child { max-width: 28rem; margin: 1.3rem 0 0; color: #655b56; font-size: .83rem; }
 
-.collection { padding: 0 1.4rem 6rem; }
+.collection { padding: 2.5rem 1.4rem 6rem; }
 .collection-heading { display: flex; flex-direction: column; align-items: start; gap: 1rem; margin-bottom: 1.4rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(32,26,24,.24); }
 .collection-heading .eyebrow { margin-bottom: .45rem; color: var(--muted); }
 .collection-heading h2 { margin: 0; font: 400 clamp(2.4rem, 8vw, 4.5rem)/.9 var(--serif); letter-spacing: -.035em; }
@@ -66,6 +61,8 @@ button { color: inherit; font: inherit; }
 .closing { display: flex; min-height: 55svh; flex-direction: column; align-items: start; justify-content: center; padding: 5rem 1.4rem; background: var(--red); color: #fff; }
 .closing h2 { max-width: 9ch; margin: 0 0 2rem; font: 400 clamp(4rem, 16vw, 8rem)/.8 var(--serif); letter-spacing: -.05em; }
 .closing > a { display: inline-flex; gap: 1.5rem; align-items: center; padding: .8rem 0; border-bottom: 1px solid rgba(255,255,255,.7); font-size: .62rem; letter-spacing: .13em; text-decoration: none; text-transform: uppercase; }
+.closing > .closing-whatsapp { min-height: 48px; margin-bottom: .75rem; padding: .8rem 1rem; border: 1px solid #fff; background: #fff; color: var(--red); font-weight: 600; }
+.closing > .closing-whatsapp:hover { background: transparent; color: #fff; }
 .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.6rem 1.4rem; background: var(--ink); color: #fff; }
 .site-footer > span { color: rgba(255,255,255,.58); font-size: .57rem; letter-spacing: .08em; }
 
@@ -84,8 +81,7 @@ button { color: inherit; font: inherit; }
     .site-header { padding: 1.8rem 3vw; }
     .hero-copy { padding: 9rem 7vw 8rem; }
     .hero-side-note { right: 2rem; bottom: 2rem; }
-    .intro { grid-template-columns: 16% 1fr; gap: 4vw; padding: 9rem 7vw 10rem; }
-    .collection { padding: 0 3vw 9rem; }
+    .collection { padding: 3.5rem 3vw 9rem; }
     .collection-heading { flex-direction: row; justify-content: space-between; align-items: end; margin-bottom: 2rem; padding-bottom: 1.3rem; }
     .look-section + .look-section { margin-top: 5rem; }
     .look-heading { flex-direction: row; align-items: center; justify-content: space-between; gap: 2rem; margin-bottom: 1.5rem; padding: 1.25rem 0; }
@@ -100,7 +96,6 @@ button { color: inherit; font: inherit; }
 
 @media (min-width: 1100px) {
     .photo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; }
-    .intro { grid-template-columns: 20% 1fr; }
     .lightbox { padding: 3.8rem 4.5rem; }
 }
 
